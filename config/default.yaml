@@ -1,0 +1,30 @@
+# Default configuration for multimodal vision-language inference
+#
+# Model settings
+model:
+  # HuggingFace model ID or local path to a vision-language model
+  model_path: "Qwen/Qwen2-VL-7B-Instruct"
+  # Override chat template (auto-detected by default)
+  chat_template: null
+  # Tensor parallelism size (increase for large models)
+  tp_size: 1
+
+# Server settings (for online serving mode)
+server:
+  host: "127.0.0.1"
+  port: 30000
+
+# Sampling parameters
+sampling:
+  temperature: 0.7
+  max_new_tokens: 1024
+  top_p: 0.9
+
+# Image input defaults
+image:
+  # Example image URL for testing
+  default_url: "https://github.com/sgl-project/sglang/blob/main/examples/assets/example_image.png?raw=true"
+
+# Video input defaults
+video:
+  max_frames: 32
